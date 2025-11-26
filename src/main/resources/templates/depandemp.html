@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>All Employees And Departments</title>
+</head>
+<body>
+	
+	
+	<h2>All Employee And Department Records</h2>
+
+	<table border="1" cellpadding="6">
+	    <tr>
+	        <th>Employee ID</th>
+	        <th>First Name</th>
+	        <th>Email</th>
+	        <th>Department</th>
+	        <th>Start Date</th>
+			<th>Department ID</th>
+			<th>Department Section</th>
+
+	</tr>
+	<tr th:each="row : ${emdp}">
+	    <td th:text="${row.employee_id}"></td>
+	    <td th:text="${row.first_name}"></td>
+	    <td th:text="${row.email}"></td>
+	    <td th:text="${row.department_name}"></td>
+	    <td th:text="${row.start_date}"></td> <!-- Add Start Date -->
+	    <td th:text="${row.dept_id}"></td>
+	    <td th:text="${row.dept_section}"></td>
+	</tr>
+
+
+			</table>
+			
+			
+</body>
+</html>

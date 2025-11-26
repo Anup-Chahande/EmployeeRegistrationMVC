@@ -1,0 +1,106 @@
+<!--<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<body>
+	<form action="/posts" method="post">
+		<input type="hidden" name="id" th:value="${depid != null ? depid.id : ''}">
+
+		<h2>Enter department id</h2>
+		<input type="text" name="depid" th:value="${depid != null ? depid.depid : ''}">
+		<h2>Enter department name</h2>
+
+		<input type="text" name="name" th:value="${depid != null ? depid.name : ''}">
+		<h2>Enter department section</h2>
+
+		<input type="text" name="section" th:value="${depid != null ? depid.section : ''}">
+
+		
+		<input type="submit">
+		
+		
+		
+	</form>	
+	
+	
+	-->
+	
+	
+	
+	
+	<!DOCTYPE html>
+	<html xmlns:th="http://www.thymeleaf.org">
+
+	<head>
+	    <title>Department Form</title>
+
+	    <!-- Bootstrap -->
+	    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+	    <style>
+	        body {
+	            background: #f2f4f7;
+	        }
+
+	        .form-box {
+	            background: white;
+	            margin: 40px auto;
+	            padding: 30px;
+	            width: 500px;
+	            border-radius: 10px;
+	            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+	        }
+
+	        h2 {
+	            text-align: center;
+	            font-weight: 700;
+	            margin-bottom: 25px;
+	        }
+	    </style>
+	</head>
+
+	<body>
+
+	<div class="form-box">
+
+	    <h2>Department Form</h2>
+
+	    <form action="/posts" method="post">
+
+	        <!-- Hidden ID for update -->
+	        <input type="hidden" name="id" th:value="${depid != null ? depid.id : ''}">
+
+	        <!-- Department ID -->
+	        <div class="mb-3">
+	            <label class="form-label">Department ID</label>
+	            <input type="text" class="form-control" name="depid"
+	                   th:value="${depid != null ? depid.depid : ''}">
+	        </div>
+
+	        <!-- Name -->
+	        <div class="mb-3">
+	            <label class="form-label">Department Name</label>
+	            <input type="text" class="form-control" name="name"
+	                   th:value="${depid != null ? depid.name : ''}">
+	        </div>
+
+	        <!-- Section -->
+	        <div class="mb-3">
+	            <label class="form-label">Section</label>
+	            <input type="text" class="form-control" name="section"
+	                   th:value="${depid != null ? depid.section : ''}">
+	        </div>
+
+	        <div class="d-flex justify-content-between">
+	            <button type="submit" class="btn btn-primary">Submit</button>
+	            <button type="reset" class="btn btn-secondary">Reset</button>
+	        </div>
+
+	    </form>
+
+	</div>
+
+	<!-- Bootstrap JS -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+	</body>
+	</html>
